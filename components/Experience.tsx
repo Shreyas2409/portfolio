@@ -5,9 +5,10 @@ const experiences = [
         location: 'Santa Clara, United States',
         period: 'Jan 2025 — Present',
         details: [
-            'Engineered a responsive UI with Flutter and Dart for a bilingual quiz app, contributing to a 35% increase in weekly active users',
-            'Developed a conversational AI tutor using Python and LangChain, focusing on iterative prompt optimization and guardrails to ensure reliable, interactive assistance',
-            'Designed and maintained a scalable backend service with Python and FastAPI, leveraging Supabase (PostgreSQL) for data persistence across authentication and real-time feedback flows',
+            'Engineered a responsive UI with Flutter and Dart for a bilingual quiz app, surfacing AI suggestions and progress summaries, resulting in a 35% increase in weekly active users',
+            'Implemented a dedicated PostgreSQL database layer to store per-user quiz sessions, improving the reliability of analytics queries and cutting ad-hoc reporting time by 40%',
+            'Wrote optimized SQL queries and aggregation pipelines to compute user-level engagement, difficulty progression, and retention metrics, improving instructor reporting efficiency by 30%',
+            'Integrated Firebase Analytics event streams with backend query results, wiring change listeners that pushed real-time insights and boosted experiment iteration speed by 25%',
         ],
     },
     {
