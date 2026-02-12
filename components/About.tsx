@@ -20,14 +20,16 @@ export default function About() {
                 </div>
                 <div className="about-text">
                     <p>
-                        I&apos;m a Software Engineer at Frugal Innovation Hub, a non-profit organization at Santa Clara University
-                        focused on developing innovative solutions for underserved communities. I specialize in building
-                        scalable backend systems, high-performance microservices, and LangChain-based conversational AI.
+                        I&apos;m a Software Engineer with 3+ years of experience engineering distributed backend systems
+                        and Generative AI solutions. I specialize in building Retrieval-Augmented Generation (RAG) pipelines
+                        with LangChain and Vector Databases like Neo4j, and designing scalable platforms supporting 100K+
+                        concurrent connections.
                     </p>
                     <p>
-                        With a Master&apos;s degree in Computer Science from Santa Clara University, I bring practical
-                        expertise in CI/CD automation, containerization with Docker and Kubernetes, and AWS cloud deployment.
-                        I&apos;m passionate about using technology to create positive social impact.
+                        With a Master&apos;s degree in Computer Science from Santa Clara University, I build enterprise
+                        full-stack applications using React, Python (FastAPI, Flask), and Java (Spring Boot), deploying
+                        to AWS and Google Cloud via Docker and Kubernetes. I&apos;m passionate about using technology
+                        to create positive social impact.
                     </p>
                 </div>
             </div>

@@ -444,6 +444,19 @@ textarea {
     border-radius: var(--radius-sm);
 }
 
+.timeline-date-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+}
+
+.timeline-subtitle {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    font-style: italic;
+}
+
 .timeline-details {
     color: var(--text-secondary);
 }

@@ -4,7 +4,7 @@ const educationData = [
         degree: 'Master of Science in Computer Science',
         school: 'Santa Clara University',
         location: 'Santa Clara, CA',
-        period: 'Jun 2025',
+        period: 'Sep 2023 — Jun 2025',
         focus: 'Focus: AI/ML, Distributed Systems, Cloud Computing',
     },
     {

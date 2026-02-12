@@ -1,19 +1,23 @@
 const skillCategories = [
     {
-        title: 'Programming Languages',
-        skills: ['Python', 'Java', 'JavaScript', 'TypeScript', 'SQL', 'HTML', 'CSS', 'C'],
+        title: 'Languages',
+        skills: ['Python', 'Java', 'JavaScript', 'TypeScript', 'SQL', 'Rust', 'HTML', 'CSS'],
     },
     {
         title: 'Frameworks',
-        skills: ['Spring Boot', 'FastAPI', 'Flask', 'React', 'Node.js', 'Express', 'Next.js', 'TensorFlow', 'Keras', 'LangChain'],
+        skills: ['Spring Boot', 'React', 'FastAPI', 'Flask', 'Express', 'Node.js', 'Next.js', 'Keras', 'TensorFlow', 'LangChain'],
     },
     {
-        title: 'Databases & Messaging',
-        skills: ['PostgreSQL', 'MySQL', 'MongoDB', 'Neo4j', 'RabbitMQ', 'Kafka', 'Cloud Firestore', 'Oracle'],
+        title: 'Data Technologies',
+        skills: ['PostgreSQL', 'MySQL', 'MongoDB', 'Neo4j', 'Data Modeling', 'Data Persistence'],
     },
     {
-        title: 'Cloud & DevOps',
-        skills: ['AWS', 'Docker', 'Kubernetes', 'Git', 'Postman', 'Jira', 'Confluence', 'CI/CD'],
+        title: 'DevOps Tools',
+        skills: ['Git', 'CI/CD', 'RabbitMQ', 'Kafka', 'Prometheus', 'Docker', 'Kubernetes', 'Jira', 'Postman', 'Confluence'],
+    },
+    {
+        title: 'Cloud Platforms',
+        skills: ['AWS', 'GCP', 'Cloud Firestore', 'AWS Serverless'],
     },
 ];
 
