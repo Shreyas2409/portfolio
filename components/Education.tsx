@@ -9,10 +9,10 @@ const educationData = [
     },
     {
         icon: '🎓',
-        degree: 'Bachelor of Engineering in Computer Science',
+        degree: 'Bachelor of Engineering, Computer Science',
         school: 'Visvesvaraya Technological University',
         location: 'India',
-        period: 'Aug 2020',
+        period: 'Aug 2016 — Aug 2020',
         focus: 'Strong foundation in Computer Science fundamentals',
     },
 ];

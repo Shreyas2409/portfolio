@@ -1,23 +1,31 @@
 const skillCategories = [
     {
         title: 'Languages',
-        skills: ['Python', 'Java', 'JavaScript', 'TypeScript', 'SQL', 'Rust', 'HTML', 'CSS'],
+        skills: ['Python', 'Java', 'JavaScript', 'TypeScript', 'SQL', 'Rust', 'CSS', 'HTML'],
     },
     {
-        title: 'Frameworks',
-        skills: ['Spring Boot', 'React', 'FastAPI', 'Flask', 'Express', 'Node.js', 'Next.js', 'Keras', 'TensorFlow', 'LangChain'],
+        title: 'Backend',
+        skills: ['Spring Boot', 'FastAPI', 'Flask', 'Express', 'Node.js'],
+    },
+    {
+        title: 'Frontend',
+        skills: ['React', 'Next.js', 'Redux', 'Material-UI', 'Tailwind'],
+    },
+    {
+        title: 'GenAI & ML',
+        skills: ['LangChain', 'TensorFlow', 'Keras', 'ONNX', 'RAG', 'Prompt Engineering'],
     },
     {
         title: 'Data Technologies',
-        skills: ['PostgreSQL', 'MySQL', 'MongoDB', 'Neo4j', 'Data Modeling', 'Data Persistence'],
+        skills: ['PostgreSQL', 'MySQL', 'MongoDB', 'Neo4j', 'Redis'],
     },
     {
-        title: 'DevOps Tools',
-        skills: ['Git', 'CI/CD', 'RabbitMQ', 'Kafka', 'Prometheus', 'Docker', 'Kubernetes', 'Jira', 'Postman', 'Confluence'],
+        title: 'Cloud & DevOps',
+        skills: ['Docker', 'Prometheus', 'Kubernetes', 'AWS', 'RabbitMQ', 'CI/CD', 'Kafka', 'GCP'],
     },
     {
-        title: 'Cloud Platforms',
-        skills: ['AWS', 'GCP', 'Cloud Firestore', 'AWS Serverless'],
+        title: 'Tools',
+        skills: ['Git', 'Jira', 'Postman', 'Confluence'],
     },
 ];
 

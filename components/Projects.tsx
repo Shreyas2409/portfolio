@@ -21,7 +21,7 @@ const projects: Project[] = [
     {
         icon: '🖼️',
         title: 'Rust Image Transform',
-        description: 'Prototyped a Rust-based web service using Axum and the image crate, enabling image transformation endpoints with a high service uptime, deployed on Render.',
+        description: 'Built an async Rust web service using Axum supporting 5 image transformation operations (resize, crop, rotate, grayscale, blur), achieving sub-100ms p95 latency and deployed on Render with zero-downtime rolling updates.',
         tags: ['Rust', 'image crate', 'Clap', 'Cargo'],
         link: 'https://github.com/Shreyas2409/Rust-Image-Transform',
         demoLink: 'https://rust-image-transform.onrender.com/',
@@ -40,7 +40,7 @@ const projects: Project[] = [
     {
         icon: '📚',
         title: 'Chat with Your Book',
-        description: 'Built a secure retrieval system for literary ingestion using Neo4j and LangChain. Applied prompt optimization to enhance LLM precision, driving a 70% increase in user engagement.',
+        description: 'Developed a resilient retrieval QA system with Neo4j vector search and LangChain orchestration, using ReAct reasoning and LLM‑as‑Judge prompts to improve answer faithfulness and reduce hallucinations.',
         tags: ['Python', 'FastAPI', 'LangChain', 'Ollama', 'Neo4j', 'Docker'],
         link: 'https://github.com/Shreyas2409/book-rag',
         category: ['AI/ML', 'Full Stack'],
@@ -58,7 +58,7 @@ const projects: Project[] = [
     {
         icon: '📰',
         title: 'Distributed Tech News Delivery System',
-        description: 'Architected a scalable gossip-based pub-sub platform with leader election and mutual exclusion, handling 100K+ concurrent connections with concurrency using Amazon EKS and Docker Hub.',
+        description: 'Architected a gossip-protocol pub-sub system with leader election and Lamport clock mutual exclusion, sustaining 100K+ concurrent connections under load testing on Amazon EKS with auto-scaling Docker containers.',
         tags: ['Python', 'Flask', 'RabbitMQ', 'Docker', 'Kubernetes'],
         link: 'https://github.com/Shreyas2409/Distributed-Tech-news-delivery-system',
         category: ['Systems', 'Backend'],
@@ -67,7 +67,7 @@ const projects: Project[] = [
     {
         icon: '🏥',
         title: 'Pneumonia Prediction via Medical Images',
-        description: 'Devised an AI-powered diagnostic pipeline using a Flask backend with TensorFlow/Keras CNN model and a React frontend for X-ray classification.',
+        description: 'Devised an AI-powered diagnostic pipeline using a Flask microservice and VGG-16 CNN, achieving 90% classification accuracy for pneumonia prediction.',
         tags: ['Python', 'Flask', 'TensorFlow', 'Keras', 'ONNX', 'React'],
         link: 'https://github.com/Shreyas2409/Pneumonia-Prediction-using-Medical-Image-Modality',
         category: ['AI/ML', 'Full Stack'],

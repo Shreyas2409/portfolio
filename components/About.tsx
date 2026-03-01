@@ -20,16 +20,15 @@ export default function About() {
                 </div>
                 <div className="about-text">
                     <p>
-                        I&apos;m a Software Engineer with 3+ years of experience engineering distributed backend systems
-                        and Generative AI solutions. I specialize in building Retrieval-Augmented Generation (RAG) pipelines
-                        with LangChain and Vector Databases like Neo4j, and designing scalable platforms supporting 100K+
-                        concurrent connections.
+                        I&apos;m a Full‑Stack & GenAI Engineer with 3+ years of experience building distributed backend systems
+                        and AI‑powered web applications. I specialize in designing platforms handling 100K+ concurrent connections
+                        using Python/Java, PostgreSQL, RabbitMQ, and Kubernetes, as well as building production RAG pipelines
+                        with LangChain and Neo4j for document QA and tutoring.
                     </p>
                     <p>
-                        With a Master&apos;s degree in Computer Science from Santa Clara University, I build enterprise
-                        full-stack applications using React, Python (FastAPI, Flask), and Java (Spring Boot), deploying
-                        to AWS and Google Cloud via Docker and Kubernetes. I&apos;m passionate about using technology
-                        to create positive social impact.
+                        With a Master&apos;s degree in Computer Science from Santa Clara University, I deliver full‑stack features
+                        in React and Next.js, and integrate cutting-edge LLMs and analytics into user‑facing products on AWS and GCP.
+                        I&apos;m passionate about using technology to create positive social impact.
                     </p>
                 </div>
             </div>

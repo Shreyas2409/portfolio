@@ -10,11 +10,13 @@ export default function Hero() {
                     Software Engineer @ Frugal Innovation Hub
                 </div>
                 <h1 className="hero-title">Shreyas Hosadurga</h1>
-                <p className="hero-tagline">Software Engineer | Backend Systems | AI Solutions</p>
+                <p className="hero-tagline">Full-Stack & GenAI Engineer | Backend Systems | AI Solutions</p>
                 <p className="hero-description">
-                    Software Engineer with 3+ years of experience engineering distributed backend systems and Generative AI solutions,
-                    including building RAG pipelines with LangChain and Vector Databases like Neo4j. Designed scalable platforms
-                    supporting 100K+ concurrent connections and optimized Rust-based microservices to sustain high uptime.
+                    Full‑Stack & GenAI Engineer with 3+ years of experience building distributed backend systems and AI‑powered web
+                    applications. Designed platforms handling 100K+ concurrent connections using Python/Java, PostgreSQL, RabbitMQ,
+                    and Kubernetes, and built production RAG pipelines with LangChain and Neo4j for document QA and tutoring.
+                    Delivered full‑stack features in React and Next.js, integrating LLMs and analytics into user‑facing products on AWS
+                    and GCP.
                 </p>
                 <div className="social-links">
                     <a href="https://github.com/Shreyas2409" target="_blank" rel="noopener noreferrer" className="social-link" aria-label="GitHub">
